@@ -26,11 +26,9 @@
         </section>
 
         <section class="banner-section">
+            <div class="banner-overlay"></div>
             <div class="banner-content">
-                <h2 class="banner-title">The Quest for Creative Conflict</h2>
-                <div class="banner-image">
-                    <div class="statue-placeholder"></div>
-                </div>
+                <h2 class="banner-title fade-in-text">The Quest for Creative Conflict</h2>
             </div>
         </section>
 
@@ -43,38 +41,67 @@
                     <p>My goal is to create meaningful digital experiences that connect with users and drive business success through thoughtful design and clean code.</p>
                 </div>
                 <div class="about-image">
-                    <div class="profile-placeholder"></div>
+                    <img src="xYI6ZjnZAOQD.jpg" alt="Designer Portrait" class="profile-img">
                 </div>
             </div>
         </section>
 
         <section class="experience-section">
-            <h3>User Experience</h3>
-            
-            <div class="project-item">
-                <h4>Picaso UX Design Project</h4>
-                <div class="project-details">
-                    <div class="project-info">
-                        <p><strong>Duration:</strong> 3 months</p>
-                        <p><strong>Role:</strong> UX Designer</p>
-                        <p><strong>Tools:</strong> Figma, Adobe XD</p>
+            <div class="experience-container">
+                <h3 class="section-number">03/</h3>
+                <h2 class="section-title">User Experience</h2>
+                
+                <div class="ux-projects-grid">
+                    <div class="ux-project-card">
+                        <h4 class="project-title">Picoo UX Design Project</h4>
+                        <p class="project-subtitle">Educational app platform</p>
+                        
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Position:</span>
+                                <span class="detail-value">UX Researcher & Designer</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-value">Eindhoven, Netherlands</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Industry:</span>
+                                <span class="detail-value">Education / Technology</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Website:</span>
+                                <span class="detail-value">www.picoo.com</span>
+                            </div>
+                        </div>
+                        
+                        <p class="project-description">As part of my role in the Picoo UX Design project, I contributed to user research, persona development, and usability testing. I helped gather insights through interviews and competitor analysis, and transformed findings into clear design decisions. This project strengthened my ability to design user-friendly experiences that balance creativity with functionality.</p>
                     </div>
-                    <div class="project-description">
-                        <p>As part of my work in the Picaso UX Design project, I was responsible for user research, wireframing, and prototyping. The project focused on improving user engagement and creating intuitive interfaces.</p>
-                    </div>
-                </div>
-            </div>
 
-            <div class="project-item">
-                <h4>Travel Explorer Website</h4>
-                <div class="project-details">
-                    <div class="project-info">
-                        <p><strong>Duration:</strong> 2 months</p>
-                        <p><strong>Role:</strong> Frontend Developer</p>
-                        <p><strong>Tools:</strong> React, CSS3</p>
-                    </div>
-                    <div class="project-description">
-                        <p>Developed a responsive travel website with interactive features and smooth animations. The project emphasized modern design principles and user experience optimization.</p>
+                    <div class="ux-project-card">
+                        <h4 class="project-title">Travel Explorer Website</h4>
+                        <p class="project-subtitle">Responsive design challenge</p>
+                        
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Position:</span>
+                                <span class="detail-value">Front-End Designer</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-value">Breda, Netherlands</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Industry:</span>
+                                <span class="detail-value">Web Design</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Website:</span>
+                                <span class="detail-value">—</span>
+                            </div>
+                        </div>
+                        
+                        <p class="project-description">For this project, I designed and built a responsive travel website as part of a design challenge. My focus was on clean layouts, mobile-friendly navigation, and visual storytelling through design. I improved my skills in HTML, CSS, and responsive layouts, while also learning how to connect design principles with user experience.</p>
                     </div>
                 </div>
             </div>
@@ -82,12 +109,29 @@
 
         <section class="recent-projects-section">
             <h3>RECENT PROJECTS</h3>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image-placeholder"></div>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="project-card">
+                            <img src="yU2BJ4JB7PxZ.webp" alt="Web Design Projects" class="project-img">
+                        </div>
+                        <div class="project-card">
+                            <img src="yUGwoRqrkoDB.jpg" alt="Portfolio Showcase" class="project-img">
+                        </div>
+                        <div class="project-card">
+                            <img src="8hJ5HtY0X9PN.png" alt="Design Portfolio" class="project-img">
+                        </div>
+                        <div class="project-card">
+                            <img src="EJNCHPjyGTgf.jpeg" alt="Creative Showcase" class="project-img">
+                        </div>
+                        <div class="project-card">
+                            <img src="KzUjUV1XQlgl.png" alt="Web Templates" class="project-img">
+                        </div>
+                    </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-image-placeholder"></div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev-btn" id="prevBtn">←</button>
+                    <button class="carousel-btn next-btn" id="nextBtn">→</button>
                 </div>
             </div>
         </section>
@@ -95,14 +139,27 @@
 
     <footer class="footer">
         <div class="footer-content">
-            <div class="footer-section">
-                <h4>Contact</h4>
-                <p>Email: contact@portfolio.com</p>
-                <p>Phone: +1 (555) 123-4567</p>
+            <div class="footer-navigation">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
             </div>
-            <div class="footer-section">
-                <h4>Follow</h4>
-                <p>LinkedIn | Twitter | GitHub</p>
+            
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Karim Massaoud - Media & Design</p>
+                <p>+31 XXX XXX XXX</p>
+                <p>karim_massaoud@gmail.com</p>
+                <p>YourPortfolio.nl.com</p>
+            </div>
+            
+            <div class="footer-logo">
+                <div class="logo-mark">K</div>
             </div>
         </div>
     </footer>
